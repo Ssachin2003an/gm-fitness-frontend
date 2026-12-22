@@ -1,0 +1,3 @@
+import React, { InputHTMLAttributes } from "react";
+type Props=InputHTMLAttributes<HTMLInputElement>&{label?:string;hint?:string;error?:string};
+export default function Input({label,hint,error,id,className="",...props}:Props){const inputId=id||props.name;return <label className="gm-field" htmlFor={inputId}>{label&&<span className="gm-field__label">{label}</span>}<input id={inputId} className={`gm-input ${error?"is-error":""} ${className}`} aria-invalid={!!error} {...props}/>{error?<small className="gm-field__error">{error}</small>:hint&&<small className="gm-field__hint">{hint}</small>}</label>}

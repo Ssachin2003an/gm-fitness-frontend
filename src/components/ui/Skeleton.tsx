@@ -1,0 +1,2 @@
+import React from "react";
+export default function Skeleton({width="100%",height=16,radius=8,className=""}:{width?:number|string;height?:number|string;radius?:number;className?:string}){return <span aria-hidden="true" className={`gm-skeleton ${className}`} style={{display:"block",width,height,borderRadius:radius}}/>}

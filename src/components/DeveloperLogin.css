@@ -1,0 +1,114 @@
+/* RC Fitness Developer Console — comet / star background (UI only) */
+.comet-container {
+  isolation: isolate;
+  border-radius: inherit;
+}
+
+.star {
+  position: absolute;
+  background: #dcecff;
+  border-radius: 50%;
+  animation: rc-twinkle 3s infinite alternate;
+  z-index: 1;
+  box-shadow: 0 0 7px rgba(197, 201, 208, 0.8);
+}
+
+@keyframes rc-twinkle {
+  0% { opacity: 0.16; transform: scale(0.8); }
+  100% { opacity: 0.9; transform: scale(1.2); }
+}
+
+.comet {
+  position: absolute;
+  height: 2px;
+  border-radius: 100%;
+  background: linear-gradient(90deg, transparent 0%, rgba(197,201,208,.08) 35%, rgba(245,245,245,.95) 100%);
+  filter: blur(1px);
+  opacity: 0;
+  animation-duration: 6s;
+  animation-iteration-count: infinite;
+  transform: rotate(-45deg);
+  z-index: 1;
+  box-shadow: 0 0 8px 1px rgba(197,201,208,.28);
+}
+
+.comet-1 { width: 80px; top: 20%; left: -80px; animation-name: rc-comet-one; animation-delay: 0s; }
+.comet-2 { width: 120px; top: 50%; left: -120px; animation-name: rc-comet-two; animation-delay: 2.5s; }
+.comet-3 { width: 60px; top: 75%; left: -60px; animation-name: rc-comet-three; animation-delay: 4s; }
+
+@keyframes rc-comet-one {
+  0% { transform: translateX(0) rotate(-45deg); opacity: 0; }
+  10%, 70% { opacity: .85; }
+  100% { transform: translate(400px, 120px) rotate(-45deg); opacity: 0; }
+}
+@keyframes rc-comet-two {
+  0% { transform: translateX(0) rotate(-45deg); opacity: 0; }
+  10%, 70% { opacity: .75; }
+  100% { transform: translate(500px, 150px) rotate(-45deg); opacity: 0; }
+}
+@keyframes rc-comet-three {
+  0% { transform: translateX(0) rotate(-45deg); opacity: 0; }
+  10%, 70% { opacity: .8; }
+  100% { transform: translate(400px, 120px) rotate(-45deg); opacity: 0; }
+}
+
+.nebula {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(34px);
+  opacity: .14;
+  z-index: 0;
+  pointer-events: none;
+}
+.nebula-1 {
+  width: 170px; height: 170px; bottom: -65px; right: -55px;
+  background: linear-gradient(135deg, rgba(255,101,0,.72), rgba(197,201,208,.28));
+  animation: rc-nebula-pulse 8s infinite alternate;
+}
+.nebula-2 {
+  width: 210px; height: 210px; top: -105px; left: -100px;
+  background: linear-gradient(135deg, rgba(8,123,235,.65), rgba(22,139,255,.28));
+  animation: rc-nebula-pulse 10s 2s infinite alternate;
+}
+.glow {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at center, rgba(8,123,235,.07) 0%, rgba(255,101,0,.035) 34%, transparent 72%);
+  animation: rc-glow-pulse 6s infinite alternate;
+}
+@keyframes rc-nebula-pulse {
+  0% { transform: scale(.8) rotate(0deg); opacity: .08; }
+  100% { transform: scale(1.2) rotate(15deg); opacity: .2; }
+}
+@keyframes rc-glow-pulse { 0% { opacity: .45; } 100% { opacity: 1; } }
+
+/* Inputs retain clear contrast and use the application's blue focus accent. */
+input:focus-visible {
+  outline: none;
+  border-color: #C5C9D0;
+  box-shadow: 0 0 0 3px rgba(22,139,255,.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .star, .comet, .nebula, .glow { animation: none !important; }
+}
+
+/* GM FITNESS — Developer login finishing layer */
+.gm-developer-login {
+  background: radial-gradient(ellipse at 50% 0%, #1B1E23 0%, #090A0C 62%);
+  color: #F5F5F5;
+}
+.gm-developer-login input {
+  color-scheme: dark;
+}
+.gm-developer-login button:focus-visible,
+.gm-developer-login input:focus-visible {
+  outline: 2px solid #C5C9D0;
+  outline-offset: 3px;
+}
+.gm-developer-login button[type="submit"] {
+  background: linear-gradient(110deg, #F5F5F5, #C5C9D0 52%, #858C98);
+  color: #090A0C;
+}

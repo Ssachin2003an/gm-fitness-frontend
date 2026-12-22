@@ -1,0 +1,39 @@
+.gm-expiring-members-page {
+  color: #F5F5F5;
+}
+.gm-expiring-members-page [class*="border-[#C5C9D0]"] {
+  border-color: rgba(197,201,208,.30);
+}
+.gm-expiring-members-page input,
+.gm-expiring-members-page select,
+.gm-expiring-members-page textarea {
+  background: #101216;
+  color: #F5F5F5;
+  border-color: #353A43;
+  border-radius: 9px;
+}
+.gm-expiring-members-page input:focus-visible,
+.gm-expiring-members-page select:focus-visible,
+.gm-expiring-members-page textarea:focus-visible,
+.gm-expiring-members-page button:focus-visible {
+  outline: 2px solid #AEB4BE;
+  outline-offset: 2px;
+}
+.gm-expiring-members-page button {
+  transition: background-color .2s ease, border-color .2s ease, transform .2s ease;
+}
+.gm-expiring-members-page button:hover {
+  border-color: rgba(197,201,208,.45);
+}
+.gm-expiring-members-page table th {
+  color: #C5C9D0;
+  font-weight: 600;
+}
+.gm-expiring-members-page .rounded-xl,
+.gm-expiring-members-page .rounded-2xl {
+  border-radius: 15px;
+}
+.gm-expiring-members-page .shadow-xl,
+.gm-expiring-members-page .shadow-2xl {
+  box-shadow: 0 16px 38px rgba(0,0,0,.28);
+}

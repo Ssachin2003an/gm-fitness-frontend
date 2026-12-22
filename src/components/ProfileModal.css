@@ -1,0 +1,28 @@
+/* GM FITNESS — Profile modal visual layer */
+.gm-profile-modal {
+  color: #F5F5F5;
+}
+.gm-profile-modal .vfc-modal {
+  border-color: rgba(197, 201, 208, .24);
+  background: #14161A;
+  color: #F5F5F5;
+}
+.gm-profile-modal .vfc-modal-header {
+  border-color: rgba(197, 201, 208, .18);
+  background: linear-gradient(110deg, #1B1E23, #14161A 55%, #1B1E23);
+}
+.gm-profile-modal input,
+.gm-profile-modal select,
+.gm-profile-modal textarea {
+  color-scheme: dark;
+}
+.gm-profile-modal button {
+  transition: background-color .2s ease, border-color .2s ease, transform .2s ease;
+}
+.gm-profile-modal button:focus-visible,
+.gm-profile-modal input:focus-visible,
+.gm-profile-modal select:focus-visible,
+.gm-profile-modal textarea:focus-visible {
+  outline: 2px solid #C5C9D0;
+  outline-offset: 2px;
+}

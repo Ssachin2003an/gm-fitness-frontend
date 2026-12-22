@@ -1,0 +1,2 @@
+import React,{ButtonHTMLAttributes} from "react";
+export default function ProgressButton({progress=0,loading=false,children,className="",...props}:{progress?:number;loading?:boolean;children:React.ReactNode;className?:string}&ButtonHTMLAttributes<HTMLButtonElement>){return <button {...props} disabled={props.disabled||loading} className={`gm-button gm-button--primary gm-progress ${className}`}><span className="gm-progress__fill" style={{width:`${Math.max(0,Math.min(100,progress))}%`}}/ ><span className="gm-progress__content">{loading?"Please wait…":children}</span></button>}

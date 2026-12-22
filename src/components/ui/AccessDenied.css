@@ -1,0 +1,16 @@
+/* GM FITNESS — Access denied notice */
+.gm-access-denied {
+  color: #E6E8EC;
+  background: rgba(197, 201, 208, .055);
+  border: 1px solid rgba(197, 201, 208, .28);
+  border-radius: 12px;
+}
+.gm-access-denied h3 {
+  color: #C5C9D0;
+}
+.gm-access-denied p {
+  color: #E6E8EC;
+}
+.gm-access-denied p:last-child {
+  color: #AEB4BE;
+}

@@ -1,0 +1,42 @@
+.gm-settings-page {
+  color: #F5F5F5;
+}
+.gm-settings-page .bg-gradient-to-br {
+  background-image: linear-gradient(145deg, #191C21 0%, #111317 100%);
+}
+.gm-settings-page [class*="border-[#C5C9D0]"] {
+  border-color: rgba(197,201,208,.32);
+}
+.gm-settings-page input:not([type="checkbox"]),
+.gm-settings-page select,
+.gm-settings-page textarea {
+  background-color: #101216;
+  color: #F5F5F5;
+  border-color: #353A43;
+  border-radius: 9px;
+}
+.gm-settings-page input:focus-visible,
+.gm-settings-page select:focus-visible,
+.gm-settings-page textarea:focus-visible,
+.gm-settings-page button:focus-visible {
+  outline: 2px solid #AEB4BE;
+  outline-offset: 2px;
+}
+.gm-settings-page button {
+  transition: background-color .2s ease, border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.gm-settings-page button:hover {
+  border-color: rgba(197,201,208,.45);
+}
+.gm-settings-page .rounded-xl {
+  border-radius: 16px;
+}
+.gm-settings-page .shadow-lg,
+.gm-settings-page .shadow-xl,
+.gm-settings-page .shadow-2xl {
+  box-shadow: 0 14px 34px rgba(0,0,0,.24);
+}
+@media (max-width: 640px) {
+  .gm-settings-page .p-6 { padding: 1rem; }
+  .gm-settings-page .px-6 { padding-left: 1rem; padding-right: 1rem; }
+}

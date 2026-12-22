@@ -1,0 +1,33 @@
+.gm-activities-page {
+  background: #090A0C;
+  color: #F5F5F5;
+}
+.gm-activities-page input,
+.gm-activities-page select {
+  background: #14161A;
+  color: #F5F5F5;
+  border: 1px solid #353A43;
+  border-radius: 10px;
+}
+.gm-activities-page input:focus-visible,
+.gm-activities-page select:focus-visible,
+.gm-activities-page button:focus-visible {
+  outline: 2px solid #AEB4BE;
+  outline-offset: 3px;
+}
+.gm-activities-page button {
+  transition: background-color .2s ease, border-color .2s ease, transform .2s ease;
+}
+.gm-activities-page button:hover {
+  border-color: rgba(197,201,208,.5);
+}
+.gm-activities-page .rounded-xl,
+.gm-activities-page .rounded-2xl {
+  border-radius: 16px;
+}
+.gm-activities-page .shadow-xl {
+  box-shadow: 0 14px 34px rgba(0,0,0,.25);
+}
+@media (max-width: 640px) {
+  .gm-activities-page { padding-left: 1rem; padding-right: 1rem; }
+}

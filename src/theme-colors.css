@@ -1,0 +1,30 @@
+/* GM FITNESS & UNISEX GYM — shared brand tokens. Legacy names are retained. */
+:root{
+--color-primary:#C5C9D0;--color-primary-dark:#AEB4BE;--color-primary-darker:#858C98;--color-primary-light:#E2E5EA;
+--color-secondary:#fff;--color-secondary-dark:#C7CBD2;--color-secondary-light:#fff;
+--color-primary-10:rgba(197,201,208,.10);--color-primary-20:rgba(197,201,208,.20);--color-primary-30:rgba(197,201,208,.30);
+--color-secondary-10:rgba(255,255,255,.06);--color-secondary-20:rgba(255,255,255,.12);--color-secondary-30:rgba(255,255,255,.20);
+--color-bg-primary:#090A0C;--color-bg-secondary:#14161A;--color-bg-tertiary:#1B1E23;--color-bg-light:#252930;
+--color-text-primary:#F5F6F7;--color-text-secondary:#C4C8CF;--color-text-tertiary:#9298A2;--color-text-muted:#737A85;
+--color-border-primary:#353A43;--color-border-secondary:#292E35;
+--color-success:#42B883;--color-success-dark:#27865D;--color-warning:#E5A94B;--color-warning-dark:#B77A25;
+--color-danger:#E45D65;--color-danger-dark:#B63B45;--color-info:#AEB7C4;--color-info-dark:#818B99;
+--color-surface:#14161A;--color-surface-hover:#22262D;--color-focus:#E2E5EA;
+--gradient-primary:linear-gradient(135deg,#F1F2F4 0%,#C5C9D0 48%,#9299A4 100%);
+--gradient-secondary:linear-gradient(135deg,#292D34 0%,#191C21 100%);
+--gradient-brand:linear-gradient(110deg,#F1F2F4 0%,#C5C9D0 50%,#858C98 100%);
+}
+.accent-primary{color:var(--color-primary)}.bg-accent-primary{background-color:var(--color-primary)}.border-accent-primary{border-color:var(--color-primary)}
+.accent-secondary{color:var(--color-secondary)}.bg-accent-secondary{background-color:var(--color-bg-tertiary)}.border-accent-secondary{border-color:var(--color-border-primary)}
+.gradient-primary-to-transparent{background:linear-gradient(to right,var(--color-primary),transparent)}.gradient-primary{background:var(--gradient-primary)}.gradient-secondary{background:var(--gradient-secondary)}.gradient-brand{background:var(--gradient-brand)}
+.icon-primary{color:var(--color-primary)}.icon-primary-bg{background:var(--color-primary-10);color:var(--color-primary)}.icon-secondary{color:var(--color-text-secondary)}.icon-secondary-bg{background:var(--color-secondary-10);color:var(--color-text-secondary)}
+.table-row-hover{transition:background-color .2s ease}.table-row-hover:hover{background:rgba(197,201,208,.055)}
+.animate-pulse-primary{animation:gm-pulse 2s ease-in-out infinite}@keyframes gm-pulse{50%{opacity:.72;box-shadow:0 0 18px rgba(197,201,208,.18)}}
+.badge-primary{background:var(--color-primary-10);color:var(--color-primary-light);border:1px solid var(--color-primary-20);border-radius:6px}
+.badge-secondary{background:var(--color-bg-light);color:var(--color-text-secondary);border:1px solid var(--color-border-primary);border-radius:6px}
+.card-primary-hover{transition:border-color .25s,box-shadow .25s,transform .25s}.card-primary-hover:hover{border-color:var(--color-primary-30);box-shadow:0 12px 30px rgba(0,0,0,.24)}
+.btn-primary{background:var(--gradient-primary);color:#111317;font-weight:700;border:1px solid transparent;border-radius:10px;transition:filter .2s,box-shadow .2s,transform .2s}
+.btn-primary:hover{filter:brightness(1.06);box-shadow:0 7px 22px rgba(197,201,208,.16);transform:translateY(-1px)}
+.btn-primary:active{transform:scale(.98)}.btn-primary:disabled{opacity:.45;cursor:not-allowed;box-shadow:none;transform:none}
+.btn-primary-outline{border:1px solid var(--color-primary);color:var(--color-primary-light);background:transparent;border-radius:10px;transition:all .2s}
+.btn-primary-outline:hover{background:var(--color-primary-10);box-shadow:0 0 0 3px var(--color-primary-10)}

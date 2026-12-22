@@ -1,0 +1,2 @@
+import React,{ReactNode} from "react";
+export default function Dropdown({trigger,children,open,className=""}:{trigger:ReactNode;children:ReactNode;open:boolean;className?:string}){return <div className={`gm-dropdown ${className}`}>{trigger}{open&&<div className="gm-dropdown__menu">{children}</div>}</div>}

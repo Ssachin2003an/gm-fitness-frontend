@@ -1,0 +1,22 @@
+/* GM FITNESS — Payment History demo */
+.gm-payment-history-demo {
+  background: #090A0C;
+  color: #F5F5F5;
+}
+.gm-payment-history-demo h1 {
+  letter-spacing: -0.025em;
+}
+.gm-payment-history-demo button {
+  border: 1px solid rgba(197, 201, 208, .3);
+  background: linear-gradient(135deg, #C5C9D0, #858C98);
+  color: #090A0C;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .24);
+}
+.gm-payment-history-demo button:hover {
+  background: linear-gradient(135deg, #F5F5F5, #AEB4BE);
+  transform: translateY(-1px);
+}
+.gm-payment-history-demo button:focus-visible {
+  outline: 2px solid #F5F5F5;
+  outline-offset: 3px;
+}

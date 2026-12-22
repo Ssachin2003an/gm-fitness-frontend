@@ -1,0 +1,2 @@
+import React from "react";
+export default function Toggle({checked,onChange,label,disabled=false}:{checked:boolean;onChange:(v:boolean)=>void;label?:string;disabled?:boolean}){return <label className={`gm-toggle ${disabled?"is-disabled":""}`}>{label&&<span>{label}</span>}<button type="button" role="switch" aria-checked={checked} disabled={disabled} className={`gm-toggle__track ${checked?"is-on":""}`} onClick={()=>onChange(!checked)}><span/></button></label>}

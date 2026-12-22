@@ -1,0 +1,3 @@
+import React from "react";
+export type TabItem={label:string;value:string;disabled?:boolean};
+export default function Tabs({items,value,onChange,className=""}:{items:TabItem[];value:string;onChange:(v:string)=>void;className?:string}){return <div className={`gm-tabs ${className}`} role="tablist">{items.map(t=><button type="button" role="tab" aria-selected={value===t.value} disabled={t.disabled} className={`gm-tab ${value===t.value?"is-active":""}`} key={t.value} onClick={()=>onChange(t.value)}>{t.label}</button>)}</div>}

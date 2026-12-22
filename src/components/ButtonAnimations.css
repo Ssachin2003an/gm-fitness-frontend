@@ -1,0 +1,117 @@
+/* =========================================================
+   VENKAT FITNESS CENTER — BUTTON ANIMATIONS
+   Class names preserved. Keyframes are now prefixed so they
+   no longer collide with Tailwind's built-in "pulse" keyframes.
+========================================================= */
+
+/* Ripple effect */
+.btn-animated {
+  position: relative;
+  overflow: hidden;
+  transform: translate3d(0, 0, 0);
+}
+
+.btn-animated .ripple {
+  position: absolute;
+  border-radius: 50%;
+  transform: scale(0);
+  animation: vfc-ripple 0.6s linear;
+  background-color: rgba(255, 255, 255, 0.28);
+  pointer-events: none;
+}
+
+@keyframes vfc-ripple {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+/* Soft pulse (continuous; use sparingly) */
+.btn-pulse {
+  animation: vfc-btn-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes vfc-btn-pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.85; }
+}
+
+/* Hover glow (all variants now use brand yellow) */
+.btn-glow:hover,
+.btn-glow-blue:hover,
+.btn-glow-purple:hover {
+  box-shadow: 0 0 18px rgba(255, 196, 0, 0.4);
+}
+
+/* Click feedback */
+.btn-click {
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), filter 0.2s ease;
+}
+
+.btn-click:hover {
+  transform: translateY(-1px);
+}
+
+.btn-click:active {
+  transform: scale(0.96);
+}
+
+/* Floating (continuous; use sparingly) */
+.btn-float {
+  animation: vfc-btn-float 3s ease-in-out infinite;
+}
+
+@keyframes vfc-btn-float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-4px); }
+}
+
+/* Shine sweep */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shine::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.22) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-25deg);
+}
+
+.btn-shine:hover::after {
+  animation: vfc-btn-shine 1.2s ease;
+}
+
+@keyframes vfc-btn-shine {
+  100% { left: 125%; }
+}
+
+/* Expand: subtle tracking change only, so there is no layout shift */
+.btn-expand {
+  transition: letter-spacing 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-expand:hover {
+  letter-spacing: 0.04em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-pulse,
+  .btn-float,
+  .btn-animated .ripple,
+  .btn-shine:hover::after {
+    animation: none !important;
+  }
+}

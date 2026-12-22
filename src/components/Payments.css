@@ -1,0 +1,37 @@
+/* GM FITNESS — Payments & Billing. Presentation-only overrides. */
+.gm-payments-page{
+ --gm-pay-panel:#14171c;--gm-pay-raised:#1b1f25;--gm-pay-border:rgba(197,201,208,.16);
+ color:#f1f2f4!important;background:transparent!important;
+}
+.gm-payments-page [class*="bg-[#171411]"],.gm-payments-page [class*="bg-[#151515]"],
+.gm-payments-page [class*="bg-[#40372E]"],.gm-payments-page [class*="bg-[#14171C]"]{
+ background:var(--gm-pay-panel)!important;
+}
+.gm-payments-page [class*="bg-[#211C16]"],.gm-payments-page [class*="bg-[#302820]"]{
+ background:var(--gm-pay-raised)!important;
+}
+.gm-payments-page [class*="border-[#FFC400]"],.gm-payments-page [class*="border-[#D5A64A]"],
+.gm-payments-page [class*="border-[#353535]"]{border-color:var(--gm-pay-border)!important}
+.gm-payments-page [class*="text-[#FFC400]"],.gm-payments-page [class*="text-[#D5A64A]"]{color:#c5c9d0!important}
+.gm-payments-page input:not([type=checkbox]):not([type=radio]),.gm-payments-page select,.gm-payments-page textarea{
+ color:#f1f2f4!important;background:#101317!important;border:1px solid #353a43!important;border-radius:10px!important;
+}
+.gm-payments-page input:focus,.gm-payments-page select:focus,.gm-payments-page textarea:focus{
+ outline:0!important;border-color:#aeb4be!important;box-shadow:0 0 0 3px rgba(197,201,208,.09)!important;
+}
+.gm-payments-page button{transition:transform .18s ease,filter .18s ease,border-color .18s ease,background .18s ease}
+.gm-payments-page button:active{transform:scale(.985)}
+.gm-payments-page table{border-collapse:separate;border-spacing:0}
+.gm-payments-page th{color:#b8bec7!important}
+.gm-payments-page tr{border-color:rgba(197,201,208,.12)!important}
+.gm-payments-page [class*="rounded-xl"][class*="border"],.gm-payments-page [class*="rounded-2xl"][class*="border"]{
+ border-color:var(--gm-pay-border)!important;
+}
+.gm-payments-page [class*="fixed inset-0"]{background:rgba(0,0,0,.78)!important;backdrop-filter:blur(8px)}
+.gm-payments-page [class*="fixed inset-0"]>div{
+ background:#14171c!important;color:#f1f2f4!important;border-color:#353a43!important;border-radius:16px!important;
+}
+.gm-payments-page .text-gray-400{color:#9298a2!important}
+.gm-payments-page .text-gray-300{color:#c4c8cf!important}
+@media(max-width:640px){.gm-payments-page{min-width:0}.gm-payments-page [class*="overflow-x-auto"]{max-width:100%}}
+@media(prefers-reduced-motion:reduce){.gm-payments-page *{animation-duration:.01ms!important;transition-duration:.01ms!important}}

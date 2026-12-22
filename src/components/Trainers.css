@@ -1,0 +1,57 @@
+/* GM FITNESS — Trainers & Staff page. UI-only overrides. */
+.body-garage-team{
+  --gm-bg:#090a0c;--gm-panel:#14171c;--gm-raised:#1b1f25;
+  --gm-silver:#c5c9d0;--gm-border:rgba(197,201,208,.16);
+  color:#f1f2f4!important;background:transparent!important;
+}
+.body-garage-team .team-summary-card{
+  background:linear-gradient(145deg,#1b1f25,#121519)!important;
+  border:1px solid var(--gm-border)!important;border-radius:14px!important;
+  box-shadow:0 12px 30px rgba(0,0,0,.22)!important;
+}
+.body-garage-team .team-summary-card:hover{
+  border-color:rgba(197,201,208,.3)!important;transform:translateY(-2px);
+}
+.body-garage-team input,.body-garage-team select,.body-garage-team textarea{
+  color:#f1f2f4!important;background:#101317!important;
+  border:1px solid #353a43!important;border-radius:10px!important;
+}
+.body-garage-team input:focus,.body-garage-team select:focus,.body-garage-team textarea:focus{
+  outline:0!important;border-color:#aeb4be!important;box-shadow:0 0 0 3px rgba(197,201,208,.09)!important;
+}
+.body-garage-team input::placeholder,.body-garage-team textarea::placeholder{color:#737a85!important}
+.body-garage-team option{background:#14171c;color:#f1f2f4}
+.body-garage-team [class*="rounded-xl"][class*="border"]{
+  border-color:var(--gm-border)!important;transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.body-garage-team [class*="rounded-xl"][class*="border"]:hover{border-color:rgba(197,201,208,.25)!important}
+.body-garage-team button{transition:transform .18s ease,filter .18s ease,background .18s ease,border-color .18s ease}
+.body-garage-team button:active{transform:scale(.985)}
+.body-garage-team button[class*="bg-[#AEB4BE]"],
+.body-garage-team button[class*="bg-[#C5C9D0]"]{
+  background:linear-gradient(135deg,#e8eaed,#aeb4be)!important;color:#111317!important;
+  border:1px solid rgba(197,201,208,.25)!important;box-shadow:0 5px 16px rgba(0,0,0,.22)!important;
+}
+.body-garage-team [class*="fixed inset-0"]{background:rgba(0,0,0,.78)!important;backdrop-filter:blur(8px)}
+.body-garage-team [class*="fixed inset-0"]>div{
+  background:#14171c!important;color:#f1f2f4!important;border:1px solid #353a43!important;
+  border-radius:16px!important;box-shadow:0 28px 80px rgba(0,0,0,.62)!important;
+}
+.body-garage-team [class*="fixed inset-0"]>div>div:first-child{
+  background:#171b21!important;border-color:#30353d!important;
+}
+.body-garage-team [class*="fixed inset-0"] h2{color:#f1f2f4!important}
+.body-garage-team [class*="fixed inset-0"] h3{color:#d5d9df!important}
+.body-garage-team [class*="fixed inset-0"] label{color:#aeb4be!important}
+.body-garage-team table{border-collapse:separate;border-spacing:0}
+.body-garage-team th{color:#b8bec7!important}
+.body-garage-team ::-webkit-scrollbar{width:7px;height:7px}
+.body-garage-team ::-webkit-scrollbar-track{background:#090a0c}
+.body-garage-team ::-webkit-scrollbar-thumb{background:#353a43;border-radius:20px}
+.body-garage-team ::-webkit-scrollbar-thumb:hover{background:#858c98}
+@media(max-width:640px){
+  .body-garage-team{min-width:0}
+  .body-garage-team [class*="fixed inset-0"]{padding:10px;align-items:flex-start}
+  .body-garage-team [class*="fixed inset-0"]>div{max-height:95vh;margin:auto 0}
+}
+@media(prefers-reduced-motion:reduce){.body-garage-team *{animation-duration:.01ms!important;transition-duration:.01ms!important}}

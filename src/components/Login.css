@@ -1,0 +1,25 @@
+/* GM FITNESS — Login page */
+.gm-login-page {
+  background: radial-gradient(ellipse at 50% 0%, #1B1E23 0%, #090A0C 58%);
+  color: #F5F5F5;
+}
+.gm-login-page input {
+  color-scheme: dark;
+}
+.gm-login-page input:focus-visible,
+.gm-login-page button:focus-visible {
+  outline: 2px solid #C5C9D0;
+  outline-offset: 3px;
+}
+.gm-login-page button[type="submit"] {
+  background: linear-gradient(110deg, #F5F5F5, #C5C9D0 48%, #858C98);
+  color: #090A0C;
+  box-shadow: 0 10px 28px rgba(197, 201, 208, .15);
+}
+.gm-login-page button[type="submit"]:hover {
+  box-shadow: 0 14px 34px rgba(197, 201, 208, .24);
+}
+.gm-login-page .ripple {
+  background: rgba(255, 255, 255, .38);
+}
+ 

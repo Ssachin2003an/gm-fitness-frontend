@@ -1,0 +1,30 @@
+/* GM FITNESS — Membership Timeline modal */
+.gm-membership-timeline-modal {
+  color: #F5F5F5;
+}
+.gm-membership-timeline-modal [class*="border-gray-800"],
+.gm-membership-timeline-modal [class*="border-gray-700"] {
+  border-color: rgba(197, 201, 208, .18) !important;
+}
+.gm-membership-timeline-modal button {
+  transition: background-color .2s ease, border-color .2s ease, transform .2s ease;
+}
+.gm-membership-timeline-modal button:focus-visible {
+  outline: 2px solid #C5C9D0;
+  outline-offset: 3px;
+}
+.gm-membership-timeline-modal ::-webkit-scrollbar {
+  width: 7px;
+}
+.gm-membership-timeline-modal ::-webkit-scrollbar-thumb {
+  background: #555B65;
+  border-radius: 20px;
+}
+.gm-membership-timeline-modal ::-webkit-scrollbar-track {
+  background: #14161A;
+}
+@media (max-width: 640px) {
+  .gm-membership-timeline-modal [class*="max-w-2xl"] {
+    max-height: 94vh;
+  }
+}

@@ -1,0 +1,69 @@
+/* GM FITNESS — Members list example */
+.gm-members-list,
+.gm-members-list-loading,
+.gm-members-list-error {
+  color: #F5F5F5;
+  background: #14161A;
+  border: 1px solid rgba(197, 201, 208, .18);
+  border-radius: 14px;
+  padding: 20px;
+}
+.gm-members-list h2 {
+  color: #F5F5F5;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 16px;
+}
+.gm-members-list .members-table {
+  overflow-x: auto;
+  border: 1px solid rgba(197, 201, 208, .16);
+  border-radius: 10px;
+}
+.gm-members-list table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #E6E8EC;
+}
+.gm-members-list th {
+  background: #1B1E23;
+  color: #C5C9D0;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-align: left;
+  text-transform: uppercase;
+}
+.gm-members-list th,
+.gm-members-list td {
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(197, 201, 208, .12);
+  white-space: nowrap;
+}
+.gm-members-list tbody tr:hover {
+  background: rgba(197, 201, 208, .045);
+}
+.gm-members-list button {
+  border: 1px solid rgba(197, 201, 208, .24);
+  border-radius: 7px;
+  padding: 6px 10px;
+  margin-right: 6px;
+  color: #F5F5F5;
+  background: #252A31;
+  transition: background .2s ease, border-color .2s ease;
+}
+.gm-members-list button:hover,
+.gm-members-list .new-data-notification button {
+  background: #C5C9D0;
+  color: #090A0C;
+}
+.gm-members-list .no-data {
+  padding: 24px;
+  color: #AEB4BE;
+  text-align: center;
+}
+.gm-members-list-loading { color: #AEB4BE; }
+.gm-members-list-error { color: #FCA5A5; }
+.gm-members-list button:focus-visible {
+  outline: 2px solid #C5C9D0;
+  outline-offset: 2px;
+}

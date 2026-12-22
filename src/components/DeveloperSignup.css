@@ -1,0 +1,25 @@
+/* GM FITNESS — Developer signup */
+.gm-developer-signup {
+  color: #F5F5F5;
+}
+.gm-developer-signup > .relative.isolate {
+  background: linear-gradient(145deg, rgba(27, 30, 35, .98), rgba(20, 22, 26, .98));
+  border-color: rgba(197, 201, 208, .22);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .65);
+}
+.gm-developer-signup input {
+  color-scheme: dark;
+}
+.gm-developer-signup input:focus-visible,
+.gm-developer-signup button:focus-visible {
+  outline: 2px solid #C5C9D0;
+  outline-offset: 3px;
+}
+.gm-developer-signup button[type="submit"] {
+  background: linear-gradient(110deg, #F5F5F5, #C5C9D0 52%, #858C98);
+  color: #090A0C;
+}
+.gm-developer-signup button[type="submit"]:hover {
+  filter: brightness(1.08);
+}
+n

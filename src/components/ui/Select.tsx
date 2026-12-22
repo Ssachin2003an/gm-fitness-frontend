@@ -1,0 +1,3 @@
+import React, { SelectHTMLAttributes } from "react";
+type Props=SelectHTMLAttributes<HTMLSelectElement>&{label?:string;options:{label:string;value:string|number}[]};
+export default function Select({label,options,id,className="",...props}:Props){return <label className="gm-field" htmlFor={id}>{label&&<span className="gm-field__label">{label}</span>}<select id={id} className={`gm-input gm-select ${className}`} {...props}>{options.map(o=><option key={o.value} value={o.value}>{o.label}</option>)}</select></label>}

@@ -1,0 +1,2 @@
+import React,{ReactNode} from "react";
+export default function StatCard({label,value,change,icon}:{label:string;value:ReactNode;change?:string;icon?:ReactNode}){return <article className="gm-card gm-stat-card"><div className="gm-stat-card__top"><span>{label}</span>{icon&&<span className="gm-stat-card__icon">{icon}</span>}</div><strong>{value}</strong>{change&&<small>{change}</small>}</article>}

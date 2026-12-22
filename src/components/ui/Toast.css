@@ -1,0 +1,22 @@
+/* GM FITNESS — Toast notifications */
+.vfc-toast {
+  border: 1px solid rgba(197, 201, 208, .22) !important;
+  border-radius: 14px !important;
+  background: linear-gradient(145deg, #1B1E23, #14161A) !important;
+  color: #F5F5F5 !important;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, .48) !important;
+  backdrop-filter: blur(16px);
+}
+.vfc-toast-success {
+  border-left: 3px solid #C5C9D0 !important;
+}
+.vfc-toast-info {
+  border-left: 3px solid #858C98 !important;
+}
+.vfc-toast-error {
+  border-left: 3px solid #F87171 !important;
+}
+.vfc-toast button:focus-visible {
+  outline: 2px solid #C5C9D0;
+  outline-offset: 2px;
+}

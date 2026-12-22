@@ -1,0 +1,27 @@
+/* GM FITNESS — Payment History modal visual layer */
+.gm-payment-history-modal {
+  color: #F5F5F5;
+}
+.gm-payment-history-modal > div:last-child {
+  isolation: isolate;
+}
+.gm-payment-history-modal [class*="border-gray-700"] {
+  border-color: rgba(197, 201, 208, 0.18) !important;
+}
+.gm-payment-history-modal button {
+  transition: background-color .2s ease, border-color .2s ease, transform .2s ease;
+}
+.gm-payment-history-modal button:focus-visible {
+  outline: 2px solid #C5C9D0;
+  outline-offset: 3px;
+}
+.gm-payment-history-modal ::-webkit-scrollbar {
+  width: 7px;
+}
+.gm-payment-history-modal ::-webkit-scrollbar-thumb {
+  background: #555B65;
+  border-radius: 20px;
+}
+.gm-payment-history-modal ::-webkit-scrollbar-track {
+  background: #14161A;
+}

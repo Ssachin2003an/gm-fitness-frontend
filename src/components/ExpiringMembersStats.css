@@ -1,0 +1,21 @@
+.gm-expiring-stats {
+  color: #F5F5F5;
+  background: linear-gradient(145deg, #191C21 0%, #111317 100%);
+  border-color: #30343B;
+}
+.gm-expiring-stats .rounded-xl {
+  border-radius: 13px;
+}
+.gm-expiring-stats button {
+  transition: background-color .2s ease, border-color .2s ease, transform .2s ease;
+}
+.gm-expiring-stats button:focus-visible {
+  outline: 2px solid #AEB4BE;
+  outline-offset: 3px;
+}
+.gm-expiring-stats button:hover {
+  border-color: rgba(197,201,208,.5);
+}
+.gm-expiring-stats .animate-pulse {
+  background-color: rgba(55,60,68,.55);
+}
