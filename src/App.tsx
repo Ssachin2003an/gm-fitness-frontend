@@ -115,6 +115,50 @@ function App() {
   const [dashboardHasSingleBranch, setDashboardHasSingleBranch] = useState(false);
   const [usersHasSingleBranch, setUsersHasSingleBranch] = useState(false);
   const [isLoggingOut, setIsLoggingOut] = useState(false);
+  const [tenantStatus, setTenantStatus] = useState<
+    'checking' | 'active' | 'suspended'
+  >('checking');
+
+  // Detect tenant suspension responses from any API request.
+  useEffect(() => {
+    const originalFetch = window.fetch.bind(window);
+    window.fetch = async (...args) => {
+      const response = await originalFetch(...args);
+      if (response.status === 423) setTenantStatus('suspended');
+      return response;
+    };
+    return () => {
+      window.fetch = originalFetch;
+    };
+  }, []);
+
+  // Check tenant status immediately and keep it in sync.
+  useEffect(() => {
+    let isMounted = true;
+    const checkTenantStatus = async () => {
+      try {
+        const response = await fetch('/api/tenant/status', {
+          method: 'POST',
+          credentials: 'include'
+        });
+        if (!isMounted) return;
+        if (response.status === 423) {
+          setTenantStatus('suspended');
+          return;
+        }
+        if (response.ok) setTenantStatus('active');
+      } catch (error) {
+        console.error('Tenant status check failed:', error);
+      }
+    };
+
+    checkTenantStatus();
+    const interval = window.setInterval(checkTenantStatus, 15000);
+    return () => {
+      isMounted = false;
+      window.clearInterval(interval);
+    };
+  }, []);
 
   // State for enquiry data to pre-fill in GymUsers add member modal
   const [enquiryDataForMember, setEnquiryDataForMember] = useState<{
@@ -624,6 +668,37 @@ function App() {
 
   return (
     <MotionConfig reducedMotion="user">
+      {tenantStatus === 'checking' ? (
+        <div className="flex min-h-screen w-full flex-col items-center justify-center bg-[#08090B] px-6 text-center text-white">
+          <div className="mb-8 flex h-28 w-28 items-center justify-center rounded-3xl border border-[#AEB4BE]/20 bg-[#171A1F] p-3 shadow-[0_0_55px_rgba(174,180,190,0.10)]">
+            <img src={logoImage} alt="GM Fitness & Unisex Gym" className="h-full w-full object-contain" />
+          </div>
+          <div className="mb-5 h-10 w-10 animate-spin rounded-full border-[3px] border-[#AEB4BE]/20 border-t-[#D8DCE2]" />
+          <h1 className="text-xl font-bold tracking-[0.16em]">GM FITNESS</h1>
+          <p className="mt-2 text-sm text-[#9298A2]">Verifying your gym account...</p>
+        </div>
+      ) : tenantStatus === 'suspended' ? (
+        <div className="relative flex min-h-screen w-full items-center justify-center overflow-hidden bg-[#08090B] px-5 py-10 text-white">
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(174,180,190,0.12),transparent_55%)]" />
+          <div className="relative w-full max-w-lg rounded-3xl border border-[#AEB4BE]/20 bg-[#14171C]/95 p-8 text-center shadow-[0_24px_90px_rgba(0,0,0,0.55)] sm:p-10">
+            <div className="mx-auto mb-7 flex h-28 w-28 items-center justify-center rounded-2xl border border-[#AEB4BE]/20 bg-[#1D2128] p-3">
+              <img src={logoImage} alt="GM Fitness & Unisex Gym" className="h-full w-full object-contain" />
+            </div>
+            <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full border border-[#AEB4BE]/25 bg-[#AEB4BE]/10 text-[#D8DCE2]">
+              <Lock className="h-7 w-7" />
+            </div>
+            <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.3em] text-[#AEB4BE]">Account Access Restricted</p>
+            <h1 className="text-2xl font-extrabold uppercase tracking-wide sm:text-3xl">Website Temporarily Suspended</h1>
+            <p className="mx-auto mt-5 max-w-md text-sm leading-7 text-[#AEB4BE]">
+              Access to the GM Fitness website has been temporarily suspended. Please contact the FutureFitness administrator for assistance.
+            </p>
+            <div className="mt-8 rounded-xl border border-[#AEB4BE]/15 bg-black/25 px-4 py-3 text-xs text-[#9298A2]">
+              This page will update automatically once access is restored.
+            </div>
+          </div>
+        </div>
+      ) : (
+        <>
       {!isAuthenticated ? (
         // Show DeveloperLogin for /developer/login path, otherwise show regular Login
         isDeveloperLoginPath ? (
@@ -1161,6 +1236,8 @@ function App() {
         onClose={() => setShowChangePasswordModal(false)}
         onSave={handleChangePassword}
       />
+        </>
+      )}
     </MotionConfig>
   );
 }
